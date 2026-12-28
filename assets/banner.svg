@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Tloml embodied intelligence banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07182e"/><stop offset=".55" stop-color="#0b2a4a"/><stop offset="1" stop-color="#123a5e"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d6fb8"/><stop offset="1" stop-color="#0a3d6e"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb02e"/><stop offset="1" stop-color="#ff7a1a"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#ffd166" stop-opacity=".95"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></radialGradient>
+    <style>
+      .title{font:800 64px 'Segoe UI',Arial,sans-serif;fill:#fff;letter-spacing:2px}
+      .sub{font:600 27px 'Segoe UI',Arial,sans-serif;fill:#ffd166}
+      .small{font:500 19px 'Segoe UI',Arial,sans-serif;fill:#cfe8ff}
+      .grid{stroke:#7fd4ff;stroke-width:2;opacity:.75}
+      .wire{fill:none;stroke:#35e0c2;stroke-width:3;stroke-dasharray:8 8;opacity:.9}
+    </style>
+  </defs>
+  <rect width="1200" height="380" fill="url(#bg)"/>
+  <g opacity=".35" stroke="#2f6ea8"><path d="M0 320H1200M0 280H1200M0 240H1200"/><path d="M80 380L360 180M320 380L520 180M600 380L700 180M900 380L900 180M1140 380L1040 180"/></g>
+
+  <!-- sun -->
+  <circle cx="1035" cy="82" r="86" fill="url(#glow)"/>
+  <g transform="translate(1035 82)">
+    <g stroke="#ffb02e" stroke-width="6" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+      <path d="M0-58V-42M0 42V58M-58 0H-42M42 0H58M-41-41L-30-30M30 30L41 41M41-41L30-30M-30 30L-41 41"/>
+    </g>
+    <circle r="34" fill="url(#amber)"/>
+  </g>
+
+  <!-- PV panels -->
+  <g transform="translate(760 205)">
+    <polygon points="0,70 150,35 205,95 55,130" fill="url(#panel)" stroke="#9fdcff" stroke-width="3"/>
+    <path class="grid" d="M38 62L92 122M75 53L130 113M112 44L167 104M18 92L172 57M36 111L190 76"/>
+    <path d="M100 128v42M70 172h70" stroke="#d7eefc" stroke-width="7" stroke-linecap="round"/>
+    <polygon points="150,55 265,28 305,78 190,105" fill="url(#panel)" stroke="#9fdcff" stroke-width="3" opacity=".92"/>
+    <path class="grid" d="M178 48L218 98M207 41L247 91M236 34L276 84M162 76L277 49"/>
+  </g>
+
+  <!-- robot arm -->
+  <g transform="translate(650 300)">
+    <rect x="-42" y="28" width="92" height="26" rx="10" fill="#173f63" stroke="#7fd4ff" stroke-width="3"/>
+    <circle cx="0" cy="28" r="20" fill="#ffb02e"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-8 0 28;10 0 28;-8 0 28" dur="5s" repeatCount="indefinite"/>
+      <path d="M0 28 L58-48" stroke="#e8f6ff" stroke-width="18" stroke-linecap="round"/>
+      <circle cx="58" cy="-48" r="15" fill="#35e0c2"/>
+      <path d="M58-48 L118-78" stroke="#e8f6ff" stroke-width="14" stroke-linecap="round"/>
+      <path d="M118-78 l28-8M118-78 l18 20" stroke="#ffb02e" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <circle cx="0" cy="28" r="7" fill="#07182e"/>
+  </g>
+
+  <!-- inspection car -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="690 0;820 0;690 0" dur="7s" repeatCount="indefinite"/>
+    <g transform="translate(0 322)">
+      <rect x="-58" y="-34" width="116" height="42" rx="14" fill="#102f4d" stroke="#7fd4ff" stroke-width="3"/>
+      <rect x="-34" y="-58" width="58" height="30" rx="10" fill="#1d6fb8"/>
+      <circle cx="-6" cy="-72" r="10" fill="#35e0c2"><animate attributeName="opacity" values="1;.25;1" dur="1.4s" repeatCount="indefinite"/></circle>
+      <path d="M-6-82v-18M-22-92h32" stroke="#35e0c2" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="-34" cy="12" r="16" fill="#07182e" stroke="#fff" stroke-width="4"/>
+      <circle cx="38" cy="12" r="16" fill="#07182e" stroke="#fff" stroke-width="4"/>
+      <circle cx="52" cy="-18" r="6" fill="#ffd166"/>
+    </g>
+  </g>
+
+  <!-- data flow -->
+  <path class="wire" d="M560 250 C650 190 720 250 800 205 C880 160 950 150 1010 118">
+    <animate attributeName="stroke-dashoffset" from="64" to="0" dur="2.4s" repeatCount="indefinite"/>
+  </path>
+  <circle r="7" fill="#35e0c2"><animateMotion dur="4s" repeatCount="indefinite" path="M560 250 C650 190 720 250 800 205 C880 160 950 150 1010 118"/></circle>
+
+  <text x="64" y="112" class="title">Tloml</text>
+  <text x="66" y="162" class="sub">具身智能 · 嵌入式 · 桌面光伏电站</text>
+  <text x="66" y="205" class="small">感知 → 预测 → 孪生 → 行动</text>
+  <text x="66" y="242" class="small">让算法走出屏幕，落到传感器、芯片和小车上。</text>
+  <g font-family="Segoe UI,Arial" font-size="16" font-weight="700">
+    <rect x="64" y="272" width="118" height="36" rx="18" fill="#ffb02e"/><text x="88" y="296" fill="#07182e">ESP32-S3</text>
+    <rect x="196" y="272" width="104" height="36" rx="18" fill="#35e0c2"/><text x="224" y="296" fill="#07182e">SolarMind</text>
+    <rect x="314" y="272" width="86" height="36" rx="18" fill="#7fd4ff"/><text x="340" y="296" fill="#07182e">ROS 2</text>
+  </g>
+</svg>
